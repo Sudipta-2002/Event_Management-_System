@@ -1,0 +1,163 @@
+export const categories = [
+  {
+    name: 'Wedding',
+    slug: 'wedding',
+    image:
+      'https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=1200&q=80',
+    summary: 'Ceremonies, receptions, decor, hospitality, and guest moments.',
+  },
+  {
+    name: 'Corporate',
+    slug: 'corporate',
+    image:
+      'https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1200&q=80',
+    summary: 'Conferences, product launches, award nights, and team events.',
+  },
+  {
+    name: 'Birthday',
+    slug: 'birthday',
+    image:
+      'https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1200&q=80',
+    summary: 'Theme parties, kids events, milestone birthdays, and catering.',
+  },
+  {
+    name: 'Concert',
+    slug: 'concert',
+    image:
+      'https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=1200&q=80',
+    summary: 'Stage, sound, artists, ticketed entry, lighting, and crowd flow.',
+  },
+]
+
+export const starterPackages = [
+  {
+    id: 1,
+    title: 'Royal Wedding Signature',
+    category: 'Wedding',
+    price: 249000,
+    duration: '2 days',
+    guests: '300 guests',
+    image:
+      'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80',
+    status: 'Active',
+    rating: 4.9,
+    bookings: 28,
+    description:
+      'A premium wedding plan with venue styling, guest welcome, floral stage design, photography, artist coordination, and hospitality desk support.',
+    includes: ['Theme decor', 'Catering coordination', 'Photo and video', 'Guest concierge'],
+  },
+  {
+    id: 2,
+    title: 'Executive Summit Pro',
+    category: 'Corporate',
+    price: 145000,
+    duration: '1 day',
+    guests: '180 guests',
+    image:
+      'https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1200&q=80',
+    status: 'Active',
+    rating: 4.8,
+    bookings: 21,
+    description:
+      'A precise conference package with registration desk, AV setup, speaker green room, branded stage, sponsor spaces, and attendee flow planning.',
+    includes: ['AV production', 'Registration desk', 'Branding zones', 'Tea and lunch service'],
+  },
+  {
+    id: 3,
+    title: 'Kids Carnival Bash',
+    category: 'Birthday',
+    price: 52000,
+    duration: '5 hours',
+    guests: '80 guests',
+    image:
+      'https://images.unsplash.com/photo-1464349153735-7db50ed83c84?auto=format&fit=crop&w=1200&q=80',
+    status: 'Active',
+    rating: 4.7,
+    bookings: 35,
+    description:
+      'A lively birthday setup with themed decor, games, anchor, cake table styling, return gift desk, and snack counters.',
+    includes: ['Theme setup', 'Games anchor', 'Cake table', 'Snack counters'],
+  },
+  {
+    id: 4,
+    title: 'Arena Concert Night',
+    category: 'Concert',
+    price: 310000,
+    duration: '1 evening',
+    guests: '1200 guests',
+    image:
+      'https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=1200&q=80',
+    status: 'Active',
+    rating: 4.9,
+    bookings: 14,
+    description:
+      'A concert production plan covering stage, lights, sound, barricading, backstage movement, artist hospitality, and ticket gate operations.',
+    includes: ['Stage production', 'Sound and lights', 'Entry gates', 'Artist hospitality'],
+  },
+]
+
+export const starterBookings = [
+  {
+    id: 'SV-1048',
+    packageId: 1,
+    customer: 'Aarav Mehta',
+    phone: '+91 98765 23410',
+    email: 'aarav@example.com',
+    package: 'Royal Wedding Signature',
+    packageDetails: starterPackages[0],
+    category: 'Wedding',
+    date: '2026-07-18',
+    amount: 249000,
+    status: 'Confirmed',
+    paymentStatus: 'Paid',
+    paymentMethod: 'Razorpay Test Mode',
+    paymentId: 'pay_test_1048',
+    guests: '300',
+    venue: 'Mumbai',
+    notes: 'Reception and wedding ceremony on the same weekend.',
+    notifyEmail: true,
+    notifyWhatsApp: true,
+  },
+  {
+    id: 'SV-1049',
+    packageId: 2,
+    customer: 'Nisha Rao',
+    phone: '+91 98111 81230',
+    email: 'nisha@example.com',
+    package: 'Executive Summit Pro',
+    packageDetails: starterPackages[1],
+    category: 'Corporate',
+    date: '2026-06-26',
+    amount: 145000,
+    status: 'Pending',
+    paymentStatus: 'Paid',
+    paymentMethod: 'Razorpay Test Mode',
+    paymentId: 'pay_test_1049',
+    guests: '180',
+    venue: 'Pune',
+    notes: 'Need branding zones and registration desk.',
+    notifyEmail: true,
+    notifyWhatsApp: false,
+  },
+  {
+    id: 'SV-1050',
+    packageId: 3,
+    customer: 'Kabir Sharma',
+    phone: '+91 90044 77561',
+    email: 'kabir@example.com',
+    package: 'Kids Carnival Bash',
+    packageDetails: starterPackages[2],
+    category: 'Birthday',
+    date: '2026-08-04',
+    amount: 52000,
+    status: 'In Review',
+    paymentStatus: 'Pending',
+    paymentMethod: 'Razorpay Test Mode',
+    paymentId: '',
+    guests: '80',
+    venue: 'Delhi',
+    notes: 'Kids carnival theme with games anchor.',
+    notifyEmail: true,
+    notifyWhatsApp: true,
+  },
+]

@@ -1,0 +1,58 @@
+export const seedPackages = [
+  {
+    title: 'Royal Wedding Signature',
+    category: 'Wedding',
+    price: 249000,
+    duration: '2 days',
+    guests: '300 guests',
+    image: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80',
+    status: 'Active',
+    rating: 4.9,
+    bookings: 28,
+    description:
+      'A premium wedding plan with venue styling, guest welcome, floral stage design, photography, artist coordination, and hospitality desk support.',
+    includes: ['Theme decor', 'Catering coordination', 'Photo and video', 'Guest concierge'],
+  },
+  {
+    title: 'Executive Summit Pro',
+    category: 'Corporate',
+    price: 145000,
+    duration: '1 day',
+    guests: '180 guests',
+    image: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1200&q=80',
+    status: 'Active',
+    rating: 4.8,
+    bookings: 21,
+    description:
+      'A precise conference package with registration desk, AV setup, speaker green room, branded stage, sponsor spaces, and attendee flow planning.',
+    includes: ['AV production', 'Registration desk', 'Branding zones', 'Tea and lunch service'],
+  },
+  {
+    title: 'Kids Carnival Bash',
+    category: 'Birthday',
+    price: 52000,
+    duration: '5 hours',
+    guests: '80 guests',
+    image: 'https://images.unsplash.com/photo-1464349153735-7db50ed83c84?auto=format&fit=crop&w=1200&q=80',
+    status: 'Active',
+    rating: 4.7,
+    bookings: 35,
+    description:
+      'A lively birthday setup with themed decor, games, anchor, cake table styling, return gift desk, and snack counters.',
+    includes: ['Theme setup', 'Games anchor', 'Cake table', 'Snack counters'],
+  },
+  {
+    title: 'Arena Concert Night',
+    category: 'Concert',
+    price: 310000,
+    duration: '1 evening',
+    guests: '1200 guests',
+    image: 'https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=1200&q=80',
+    status: 'Active',
+    rating: 4.9,
+    bookings: 14,
+    description:
+      'A concert production plan covering stage, lights, sound, barricading, backstage movement, artist hospitality, and ticket gate operations.',
+    includes: ['Stage production', 'Sound and lights', 'Entry gates', 'Artist hospitality'],
+  },
+]
